@@ -1,6 +1,6 @@
 cask "memoe" do
-  version "0.3.30"
-  sha256 "2218604902643f8f2c60f038a6ea34822f8c02785c1e7cb1f2fd786b0d26006b"
+  version "0.3.31"
+  sha256 "271f2217021b3986a876817dbbbdfa80b844379a4989de7771e3c36f2f2e72bc"
 
   url "https://github.com/Izzy-Gottz/moe-releases/releases/download/v#{version}/Memoe-#{version}.dmg",
       verified: "github.com/Izzy-Gottz/moe-releases/"
